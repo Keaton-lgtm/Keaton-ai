@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>KEATON AI — L'intelligence à ton image</title>
+<style>
+:root{--bg:#0c0c0d;--panel:#171719;--panel2:#202023;--gold:#d8b568;--gold2:#f0d99f;--muted:#a9a9ad;--line:#343438}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -10%,#302719 0,#111 35%,var(--bg) 70%);color:#f6f3ed;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+header{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100vw - 1100px)/2));background:#0d0d0eea;position:sticky;top:0;backdrop-filter:blur(12px);z-index:2}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold2);font-family:Georgia,serif;font-size:27px;box-shadow:0 0 22px #d8b56822}.brand strong{letter-spacing:2px}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.5px;margin-top:3px}
+.pill{border:1px solid #66532e;color:var(--gold2);padding:7px 11px;border-radius:99px;font-size:11px;letter-spacing:.5px}
+main{max-width:1000px;margin:0 auto;padding:56px 22px 40px}.eyebrow{color:var(--gold);letter-spacing:2.4px;font-size:11px;font-weight:700}.hero{text-align:center;max-width:720px;margin:0 auto 42px}.hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(34px,6vw,58px);line-height:1.08;margin:15px 0}.hero h1 span{color:var(--gold2)}.hero p{color:#c3c0ba;line-height:1.7;font-size:15px;margin:0 auto;max-width:570px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px;margin:0 auto}.service{border:1px solid var(--line);background:linear-gradient(145deg,#1c1c1f,#141416);border-radius:16px;padding:20px;text-align:left;color:inherit;cursor:pointer;transition:.2s}.service:hover,.service:focus{border-color:var(--gold);transform:translateY(-2px);outline:none}.service .ico{font-size:23px;color:var(--gold)}.service h3{margin:12px 0 6px;font-size:15px}.service p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.chat{max-width:760px;margin:28px auto 0;border:1px solid var(--line);border-radius:18px;background:#141416;overflow:hidden}.chathead{padding:15px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.chathead b{font-size:14px}.chathead span{color:var(--muted);font-size:11px}.messages{padding:18px;min-height:142px;max-height:330px;overflow:auto;display:flex;flex-direction:column;gap:12px}.bubble{max-width:88%;padding:13px 15px;border-radius:14px;font-size:14px;line-height:1.6;white-space:pre-wrap}.bot{background:#242427;border:1px solid #39393d;align-self:flex-start}.user{background:#4b3b20;color:#fff4d8;align-self:flex-end}.composer{border-top:1px solid var(--line);padding:12px;display:flex;gap:9px}.composer input{flex:1;min-width:0;background:#202023;border:1px solid #3a3a3e;border-radius:12px;padding:13px;color:white;font:inherit;outline:none}.composer input:focus{border-color:var(--gold)}button.send,.primary{background:linear-gradient(135deg,#e4c47d,#b38a3f);color:#17130b;border:0;border-radius:12px;padding:0 19px;font-weight:700;cursor:pointer}.note{text-align:center;color:#85858b;font-size:11px;line-height:1.6;margin:15px auto 0;max-width:650px}footer{text-align:center;border-top:1px solid var(--line);padding:22px;color:#777;font-size:11px;letter-spacing:.4px;margin-top:45px}
+@media(max-width:560px){main{padding-top:40px}.grid{grid-template-columns:1fr}.service{padding:17px}.pill{font-size:10px}.hero{margin-bottom:30px}.composer{padding:10px}.send{padding:0 14px!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="mark">K</div><div><strong>KEATON AI</strong><small>L'intelligence à ton image.</small></div></div>
+  <div class="pill">APERÇU — VERSION 0.1</div>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">BIENVENUE DANS UN NOUVEL ESPACE</div>
+    <h1>Vos idées méritent<br><span>de prendre forme.</span></h1>
+    <p>Un assistant polyvalent pour réfléchir, apprendre, créer et faire avancer vos projets. Une expérience claire, utile et professionnelle.</p>
+  </section>
+  <section class="grid" aria-label="Services">
+    <button class="service" data-prompt="Aide-moi à organiser mes priorités et mon quotidien."><div class="ico">◈</div><h3>Assistant personnel</h3><p>Organiser ses idées, ses tâches et ses priorités.</p></button>
+    <button class="service" data-prompt="Aide-moi à analyser une situation et à construire une stratégie."><div class="ico">◎</div><h3>Conseils & stratégie</h3><p>Prendre du recul et décider avec méthode.</p></button>
+    <button class="service" data-prompt="Aide-moi à créer un contenu clair et captivant."><div class="ico">✧</div><h3>Création de contenu</h3><p>Rédiger, imaginer et mieux communiquer.</p></button>
+    <button class="service" data-prompt="Aide-moi à structurer et développer mon projet professionnel."><div class="ico">▱</div><h3>Entrepreneuriat</h3><p>Structurer ses projets et passer à l'action.</p></button>
+  </section>
+  <section class="chat">
+    <div class="chathead"><b>Conversation de démonstration</b><span>Mode prototype</span></div>
+    <div class="messages" id="messages"><div class="bubble bot">Bonjour ! Je suis KEATON AI. Comment puis-je vous aider aujourd'hui ? Choisissez un domaine ci-dessus ou écrivez votre besoin.</div></div>
+    <form class="composer" id="form"><input id="prompt" autocomplete="off" placeholder="Écrivez votre message…" aria-label="Votre message"><button class="send" type="submit">Envoyer</button></form>
+  </section>
+  <p class="note">Cette version est une maquette locale : elle teste l'interface et les interactions, mais ne génère pas encore de réponses avec une véritable IA. Aucune donnée n'est envoyée à un serveur.</p>
+</main>
+<footer>KEATON AI © 2026 · Créé par Mr Keaton</footer>
+<script>
+const messages=document.getElementById('messages'), input=document.getElementById('prompt');
+function add(text,kind){const el=document.createElement('div');el.className='bubble '+kind;el.textContent=text;messages.appendChild(el);messages.scrollTop=messages.scrollHeight}
+document.querySelectorAll('.service').forEach(btn=>btn.addEventListener('click',()=>{input.value=btn.dataset.prompt;input.focus()}));
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const value=input.value.trim();if(!value)return;add(value,'user');input.value='';add("Merci pour votre message. Le moteur d'intelligence artificielle sera connecté dans une prochaine étape. Pour le moment, cette maquette sert à tester l'interface de KEATON AI.",'bot')});
+</script>
+</body>
+</html>
